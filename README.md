@@ -2,6 +2,8 @@
 
 SSLGearGrabber
 
+> *By hand, AI-improved*: I wrote this by hand, then used AI to improve it. [My other projects and their tags](https://github.com/ztancrell)
+
 AutoHotkey Script: Automated Gear Collection for ShellShock Live
 
 Description
